@@ -1,6 +1,6 @@
 # SigmaOS-dev-tools
 
-Development tools for SigmaOS inspired by SigmaOS Linux
+Development tools for SigmaOS SigmaOS-native component
 
 - **Category:** Developer Tools
 - **Engine:** dev_tools
