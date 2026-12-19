@@ -1,6 +1,6 @@
 ---
 name: sigmaos-dev-tools-maintenance
-description: Maintain SigmaOS-dev-tools (system): Developer toolchain helpers
+description: "Maintain SigmaOS-dev-tools (system): Developer toolchain helpers"
 ---
 
 # SigmaOS-dev-tools Maintenance & Parity Skill
