@@ -3,7 +3,7 @@ name = "SigmaOS-dev-tools"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS sigmaos-dev-tools component"
+description = "Developer toolchain helpers"
 
 [lib]
 name = "dev_tools"
