@@ -1,6 +1,7 @@
 [component]
 name = "SigmaOS-dev-tools"
 description = "Developer toolchain helpers"
+license = "GPL-3.0-or-later"
 version = "0.1.0"
 tier = 2
 
